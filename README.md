@@ -1,16 +1,46 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# ✦ Анастасия — Personal Website
 
-Currently, two official plugins are available:
+Персональный сайт-визитка и цифровое портфолио, созданное для знакомства с моими проектами, навыками и контактами.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✧ О проекте
 
-## React Compiler
+Сайт объединяет информацию обо мне, мои проекты и способы связи в одном минималистичном пространстве.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Визуальная концепция построена вокруг сочетания глубокого винного бордового и ледяного голубого оттенков.
 
-## Expanding the ESLint configuration
+## ✧ Возможности
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Персональный первый экран
+- Раздел «Обо мне»
+- Портфолио проектов
+- Ссылки на GitHub и Telegram
+- Контактная электронная почта
+- Плавная анимация появления секций
+- Анимированные декоративные элементы
+- Адаптивная вёрстка для мобильных устройств
+
+## ✧ Проекты
+
+| Проект | Описание |
+|---|---|
+| [WARDROBE](https://wardrobe-tau-nine.vercel.app/) | Органайзер гардероба |
+| [FINANCE TRACKER](https://finance-tracker-virid-six-26.vercel.app/) | Приложение для учёта финансов |
+
+## ✧ Технологии
+
+- React
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+
+## ✧ Контакты
+
+- Telegram: [@hedetta](https://t.me/hedetta)
+- GitHub: [hedetta](https://github.com/hedetta)
+- Email: kurockinaa50@gmail.com
+
+---
+
+© 2026 Анастасия
